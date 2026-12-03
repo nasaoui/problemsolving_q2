@@ -1,0 +1,31 @@
+# CLion / CMake
+cmake-build-*/
+build/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
+
+# Build output
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.ipch
+*.tlog
+*.log
+*.recipe
+*.enc
+
+# OS
+Thumbs.db
+.DS_Store

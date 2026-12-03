@@ -1,3 +1,0 @@
-﻿  hello.c
-C:\Users\nasee\source\repos\dag1\ex1_1_hello\hello.c(7,14): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
-  ex1_1_hello.vcxproj -> C:\Users\nasee\source\repos\dag1\x64\Debug\ex1_1_hello.exe
