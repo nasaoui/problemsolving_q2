@@ -22,6 +22,7 @@ foreach(src IN LISTS EXERCISE_SOURCES)
     endif()
     add_executable(${target} "${src}")
     if(MSVC)
+        # (MSVC's console output is not buffered the same way; nothing to add.)
         target_compile_options(${target} PRIVATE /W4)
     else()
         # Old-style code that Visual Studio accepts (e.g. "main()" without int)
@@ -29,5 +30,7 @@ foreach(src IN LISTS EXERCISE_SOURCES)
         target_compile_options(${target} PRIVATE -Wall -Wextra
             -Wno-error=implicit-int -Wno-error=implicit-function-declaration
             -Wno-error=int-conversion -Wno-error=incompatible-pointer-types)
+        # Show printf output immediately in CLion's Run/Debug console.
+        target_sources(${target} PRIVATE "${CMAKE_SOURCE_DIR}/cmake/unbuffered_stdout.c")
     endif()
 endforeach()
