@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ex1_1_hello/ex1_1_hello.vcxproj" />
+  <Project Path="ex1_2_2debug/ex1_2_2debug.vcxproj" />
+</Solution>
