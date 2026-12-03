@@ -22,6 +22,11 @@ int main(void)
     scanf("%d", &a);
     scanf("%d", &b);
 
+    printf("one\n");
+    printf("two\n");
+    printf("three\n");
+
+
     while (b > 0)
     {
         result *= a;
