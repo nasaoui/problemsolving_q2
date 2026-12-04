@@ -8,7 +8,7 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 # A new exercise only needs a new folder with a .c file in it, then
 # "Reload CMake Project" in CLion: it appears in the run-configuration list.
 file(GLOB_RECURSE EXERCISE_SOURCES CONFIGURE_DEPENDS
-     "${CMAKE_SOURCE_DIR}/ex*/*.c")
+        "${CMAKE_SOURCE_DIR}/les*/*.c")
 
 foreach(src IN LISTS EXERCISE_SOURCES)
     get_filename_component(name "${src}" NAME_WE)
@@ -20,7 +20,10 @@ foreach(src IN LISTS EXERCISE_SOURCES)
     else()
         set(target "${dir}")
     endif()
+    # Keep this line as it is: every exercise is built from its own .c file only.
+    # If CLion adds file names here ("Add to targets" ticked), remove them again.
     add_executable(${target} "${src}")
+
     if(MSVC)
         # (MSVC's console output is not buffered the same way; nothing to add.)
         target_compile_options(${target} PRIVATE /W4)
